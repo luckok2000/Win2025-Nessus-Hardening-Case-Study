@@ -1,0 +1,18 @@
+# Raw telemetry and exported data
+*.jsonl
+*.log
+*.csv
+*.pcap*
+
+# Secrets and credentials
+*.env
+*.pem
+*.key
+
+# Office documents and backups
+*.docx
+*.xlsx
+*.bak
+
+# OS metadata
+.DS_Store
